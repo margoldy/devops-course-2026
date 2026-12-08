@@ -1,0 +1,5 @@
+app_image: "ghcr.io/margoldy/devops-ci-app"
+app_tag: "3a08e178040006adfa4889e35d7b5b8b1fecc9ca"
+app_container_name: "devops-ci-app"
+app_host_port: 5000
+app_internal_port: 5000
